@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mihawnk-nft/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/rank.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 [![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mihawnk-nft/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/reward.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
-Entry for the make.fun **Exact Set Cover Benchmark (Python)** bounty: for each
+Entry for the make.fun **Exact Set Cover Benchmark (Python)** bounty
+([bounty page](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)): for each
 instance in a batch, print the exact minimum number of subsets covering the
 universe `{0..U-1}` (U ≤ 40, M ≤ 64), or `-1` when some element is in no
 subset. Least CPU time among exact entries wins. Pure Python standard library,
